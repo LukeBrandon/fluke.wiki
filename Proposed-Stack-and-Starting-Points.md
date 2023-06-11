@@ -7,6 +7,7 @@ Crates:
 
 ### Starting points:
 - To get started we will need some basic models set up to allow us to store information and build out the app's functionality
+  - Messages
   - Users
   - Servers
   - Channels
