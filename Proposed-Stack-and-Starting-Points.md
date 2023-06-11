@@ -1,5 +1,5 @@
 To get started we will need some basic DB models set up to start fetching and displaying data.
-We could MOST simply start with displaying all of the messages in the database
+We could MOST simply start with displaying all of the messages in the database and then extend to do permissions, servers, channels, and that sort of thing later
 
 Crates:
 - `sqlx`
